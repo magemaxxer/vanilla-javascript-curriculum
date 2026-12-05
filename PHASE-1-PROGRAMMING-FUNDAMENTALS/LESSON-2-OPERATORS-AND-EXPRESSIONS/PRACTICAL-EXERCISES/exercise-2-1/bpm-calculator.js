@@ -25,3 +25,9 @@ calculateBeatDuration()
 bpmValue = 195;
 
 calculateBeatDuration()
+
+// Attempt 3
+
+function beatDurationCalculation => bpm {
+    60000/bpm 
+}

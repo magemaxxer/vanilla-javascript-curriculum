@@ -11,8 +11,8 @@ const, let and var.
 Strings.
 Numbers and integers.
 Booleans.
-Undefined...
-Null...
+Undefined.
+Null.
 The typeof operator.
 Primitive data types.
 Dynamic typing.
