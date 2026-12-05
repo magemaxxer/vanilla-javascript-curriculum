@@ -28,6 +28,8 @@ calculateBeatDuration()
 
 // Attempt 3
 
-function beatDurationCalculation => bpm {
-    60000/bpm 
+function beatDurationCalculation (bpm) {
+    console.log(`The beat duration in this song is ${60000/bpm} milliseconds`)
 }
+
+beatDurationCalculation(120)
